@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "liturgia": "1º Domingo do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Mc 13,33-37",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+    "texto": "Naquele tempo, disse Jesus aos seus discípulos: 33“Cuidado! Ficai atentos, porque não sabeis quando chegará o momento. 34É como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa. E mandou o porteiro ficar vigiando. 35Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer. 36Para que não suceda que, vindo de repente, ele vos encontre dormindo. 37O que vos digo, digo a todos: vigiai!”"
+  },
+  "primeiraLeitura": {
+    "referencia": "Is 63,16-17.19; 64,2-7",
+    "texto": "Senhor, tu és nosso pai, nosso redentor; eterno é o teu nome. 17Como nos deixaste andar longe de teus caminhos e endureceste nossos corações para não termos o teu temor? Por amor de teus servos, das tribos de tua herança, volta atrás. 19Ah! se rompesses os céus e descesses! As montanhas se desmanchariam diante de ti. 64,2Desceste, pois, e as montanhas se derreteram diante de ti. 3Nunca se ouviu dizer nem chegou aos ouvidos de ninguém, jamais olhos viram que um Deus, exceto tu, tenha feito tanto pelos que nele esperam. 4Vens ao encontro de quem pratica a justiça com alegria, de quem se lembra de ti em teus caminhos. Tu te irritaste, porque nós pecamos; é nos caminhos de outrora que seremos salvos. 5Todos nós nos tornamos imundície, e todas as nossas boas obras são como um pano sujo; murchamos todos como folhas, e nossas maldades empurram-nos como o vento. 6Não há quem invoque teu nome, quem se levante para encontrar-se contigo; escondeste de nós tua face e nos entregaste à mercê da nossa maldade. 7Assim mesmo, Senhor, tu és nosso pai, nós somos barro; tu, nosso oleiro, e nós todos, obra de tuas mãos."
+  },
+  "reflexao": {
+    "tituloBreve": "Vigiar é trabalhar acordado",
+    "corpo": "A casa de que fala Jesus não está vazia à espera de um sinal no céu: está cheia de tarefas distribuídas — \"a cada um sua tarefa\" (Mc 13,34). O Senhor não pede sentinelas insones diante do horizonte, mas servos fiéis diante da mesa, da vassoura, do balcão, do berço. A vigilância cristã não se mede pela tensão do olhar fixo no relógio da história, mas pela qualidade de alma com que se cumpre o que já está nas mãos.\n\nAí está o corte: \"vigiai\" (Mc 13,37) não é esperar — é trabalhar acordado. Pode-se cumprir toda a lista de deveres e ainda assim dormir, se o coração estiver ausente de Deus enquanto as mãos se movem. É o sono mais perigoso: o de quem não falta ao dever, mas falta à presença.\n\nSão Josemaría insistia, no espírito de Caminho, que não há santidade possível fora do instante presente: adiar a entrega para um momento mais solene, mais recolhido, mais \"espiritual\", é precisamente o modo mais civilizado de dormir enquanto se finge vigiar.\n\nA falha que este Evangelho acusa não é a preguiça grosseira, mas a distração fina: cumprir tarefas com o coração em outro lugar, vigiar o relógio do dever e não o Dono da casa. Quantas vezes o trabalho, a família, a própria oração são feitos por hábito, sem que o servo levante os olhos para Quem, de fato, está para chegar?\n\nMas a casa não pertence a um estranho: pertence ao Pai. E o Pai que vem \"de repente\" (Mc 13,36) não surpreende como ladrão quem já vive à sua espera como filho. A vigilância cristã não é ansiedade de escravo, mas atenção amorosa de quem sabe que Aquele que regressa é o próprio Pai — e por isso cada tarefa pequena, feita com amor, já é parte da festa que O recebe.",
+    "paraSilencio": "Em que tarefa de hoje minhas mãos estavam ocupadas, mas meu coração estava ausente?",
+    "proposito": "Antes da primeira tarefa importante do dia, parar três segundos e oferecê-la conscientemente ao Pai, renovando a intenção de fazê-la para Ele.",
+    "ancora": "No espírito de Caminho, ao falar da santificação do momento presente e de não adiar para um futuro mais propício a entrega a Deus que se deve fazer agora.",
+    "imageTheme": "O senhor que parte e confia a casa aos servos; o porteiro vigilante aguardando"
+  },
+  "image": null,
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-11-29T11:47:34.772Z",
+    "caracteres": 1647
+  }
+}
