@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "liturgia": "Santo André, Apóstolo, Festa",
+  "cor": "Vermelho",
+  "evangelho": {
+    "referencia": "Mt 4,18-22",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+    "texto": "Naquele tempo, 18quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André. Estavam lançando a rede ao mar, pois eram pescadores. 19Jesus disse a eles: “Segui-me, e eu farei de vós pescadores de homens”. 20Eles, imediatamente, deixaram as redes e o seguiram. 21Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João. Estavam na barca com seu pai, Zebedeu, consertando as redes. Jesus os chamou. 22Eles, imediatamente, deixaram a barca e o pai e o seguiram."
+  },
+  "primeiraLeitura": {
+    "referencia": "Rm 10,9-18",
+    "texto": "Irmãos, 9se, com tua boca, confessares Jesus como Senhor e, no teu coração, creres que Deus o ressuscitou dos mortos, serás salvo. 10É crendo no coração que se alcança a justiça e é confessando a fé com a boca que se consegue a salvação. 11Pois a Escritura diz: “Todo aquele que nele crer não ficará confundido”. 12Portanto, não importa a diferença entre judeu e grego; todos têm o mesmo Senhor, que é generoso para com todos os que o invocam. 13De fato, todo aquele que invocar o nome do Senhor será salvo. 14Mas como invocá-lo sem antes crer nele? E como crer sem antes ter ouvido falar dele? E como ouvir sem alguém que pregue? 15E como pregar sem ser enviado para isso? Assim é que está escrito: “Quão belos são os pés dos que anunciam o bem”. 16Mas nem todos obedeceram à Boa-nova. Pois Isaías diz: “Senhor, quem acreditou em nossa pregação?” 17Logo, a fé vem da pregação, e a pregação se faz pela palavra de Cristo. 18Então, eu pergunto: será que eles não ouviram? Certamente que ouviram, pois “a voz deles se espalhou por toda a terra, e as suas palavras chegaram aos confins do mundo”."
+  },
+  "reflexao": {
+    "tituloBreve": "O Advérbio Que Converte",
+    "corpo": "Dois cenários na mesma praia. De um lado, Simão e André, rede já lançada ao mar — o trabalho em pleno movimento. Do outro, Tiago e João, sentados na barca com o pai, remendando as redes — o trabalho ainda por terminar. Jesus passa e chama os quatro. Nenhum estava de mãos vazias; nenhum tinha a agenda livre.\n\nO versículo não se detém no chamado, que era esperado de um Mestre; detém-se no advérbio: \"imediatamente deixaram\" (v. 20) e de novo \"imediatamente deixaram a barca e o pai\" (v. 22). Não há cláusula de prazo, não há \"deixa eu terminar o remendo\", não há conselho de família. A palavra corta porque descreve exatamente o que, em nós, quase nunca acontece: a resposta sem interstício entre ouvir e agir.\n\nSão Josemaría, no espírito de Caminho, ao tratar da generosidade da entrega, insiste em que não se regateia com Deus — que o \"sim\" a Cristo se estraga quando vem acompanhado de \"mas\", de \"ainda não\", de \"primeiro preciso organizar isto\". É precisamente essa a ferida que o texto expõe: não a falta de fé, mas o hábito de adiar a fé para depois do remendo. Adiamos a oração para quando a semana acalmar, a confissão para quando tivermos mais tempo, a correção de um defeito concreto para uma ocasião mais conveniente — e a barca nunca para de precisar de reparo.\n\nMas o Evangelho não condena Zebedeu nem as redes rasgadas; mostra apenas que, diante do olhar de Cristo, tudo o que parecia urgente se revela adiável, e só Ele não. Isso não é desespero: é filiação. O Pai que chamou André sem aviso prévio é o mesmo que hoje espera, paciente, um \"imediatamente\" seu, sabendo que cada demora de ontem pode tornar-se recomeço nesta tarde de oração.",
+    "paraSilencio": "Que rede exatamente estou remendando agora, enquanto adio o 'sim' que já ouvi?",
+    "proposito": "Hoje, diante da primeira resistência interior a algo que Deus pede, responder sem adiar — um ato concreto, pequeno e imediato.",
+    "ancora": "São Josemaría, em Caminho, ao falar da generosidade na entrega a Deus, adverte contra regatear ou pôr condições ao chamado divino.",
+    "imageTheme": "Jesus chama Pedro e André, depois Tiago e João, à beira do mar da Galileia"
+  },
+  "image": {
+    "query": "calling of the apostles Peter Andrew painting",
+    "title": "Duccio di Buoninsegna, The Calling of the Apostles Peter and Andrew, 1308-1311, NGA 282.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Duccio_di_Buoninsegna%2C_The_Calling_of_the_Apostles_Peter_and_Andrew%2C_1308-1311%2C_NGA_282.jpg/1920px-Duccio_di_Buoninsegna%2C_The_Calling_of_the_Apostles_Peter_and_Andrew%2C_1308-1311%2C_NGA_282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Duccio_di_Buoninsegna%2C_The_Calling_of_the_Apostles_Peter_and_Andrew%2C_1308-1311%2C_NGA_282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Duccio_di_Buoninsegna,_The_Calling_of_the_Apostles_Peter_and_Andrew,_1308-1311,_NGA_282.jpg",
+    "artist": "Duccio di Buoninsegna",
+    "credit": "This file was donated to Wikimedia Commons as part of a project by the National Gallery of Art. Please see the Gallery's Open Access Policy.",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-11-30T13:21:44.450Z",
+    "caracteres": 1655
+  }
+}
