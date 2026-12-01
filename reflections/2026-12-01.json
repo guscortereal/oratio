@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "liturgia": "3ª feira da 1ª Semana do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Lc 10,21-24",
+    "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
+    "texto": "21Naquele momento, Jesus exultou no Espírito Santo e disse: “Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado. 22Tudo me foi entregue pelo meu Pai. Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar”. 23Jesus voltou-se para os discípulos e disse-lhes em particular: “Felizes os olhos que veem o que vós vedes! 24Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo e não puderam ver; quiseram ouvir o que estais ouvindo e não puderam ouvir”."
+  },
+  "primeiraLeitura": {
+    "referencia": "Is 11,1-10",
+    "texto": "Naquele dia, 1nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor. 2Sobre ele repousará o Espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus; 3no temor do Senhor encontra ele seu prazer. Ele não julgará pelas aparências que vê nem decidirá somente por ouvir dizer, 4mas trará justiça para os humildes e uma ordem justa para os homens pacíficos; fustigará a terra com a força da sua palavra e destruirá o mau com o sopro dos lábios. 5Cingirá a cintura com a correia da justiça e as costas com a faixa da fidelidade. 6O lobo e o cordeiro viverão juntos e o leopardo deitar-se-á ao lado do cabrito; o bezerro e o leão comerão juntos e até mesmo uma criança poderá tangê-los. 7A vaca e o urso pastarão lado a lado, enquanto suas crias descansam juntas; o leão comerá palha como o boi; 8a criança de peito vai brincar em cima do buraco da cobra venenosa; e o menino desmamado não temerá pôr a mão na toca da serpente. 9Não haverá danos nem mortes por todo o meu santo monte: a terra estará tão repleta do saber do Senhor quanto as águas que cobrem o mar. 10Naquele dia, a raiz de Jessé se erguerá como um sinal entre os povos; hão de buscá-la as nações, e gloriosa será a sua morada."
+  },
+  "reflexao": {
+    "tituloBreve": "Felizes os olhos pequenos",
+    "corpo": "Os setenta e dois acabam de voltar da missão. Jesus, diante deles, não analisa relatórios: exulta no Espírito Santo. E a primeira coisa que sai de seu coração é um louvor que soa quase escandaloso: \"Escondeste essas coisas aos sábios e inteligentes e as revelaste aos pequeninos\" (Lc 10,21). Não há aqui desprezo pela inteligência, mas uma sentença que corta: o acesso ao mistério de Deus não se conquista por mérito de cultura, de método ou de esforço racional. Recebe-se. E só se recebe com mãos vazias.\n\nÉ precisamente aqui que o versículo acusa algo muito concreto: a tentação de querer entender a fé antes de vivê-la, de julgar o Evangelho como quem julga uma tese — de fora, com distância crítica, em vez de deixar-se olhar por dentro, como criança. É a soberba sutil de quem está tão seguro do que já sabe sobre Deus que deixa de vê-lo passar na reunião cansativa, no filho que interrompe, na fila do supermercado deste Advento. \"Felizes os olhos que veem o que vós vedes\" (Lc 10,23) — e muitos profetas quiseram ver e não puderam. Nós vemos, e às vezes não olhamos.\n\nSão Josemaría, ao falar da infância espiritual no espírito de Caminho, insiste em que não há atalho para Deus que não passe pela pequenez confiada de um filho: é essa pequenez, não a erudição, que abre a porta à intimidade com o Pai que o próprio Filho quer revelar.\n\nA ferida que o texto expõe não fica aberta: se és pequenino — e és, baptizado, filho — já estás no lado de dentro do louvor de Jesus. Não precisas merecer a revelação; precisas só deixar de resistir a ela com a pretensão de entendê-la primeiro.",
+    "paraSilencio": "O que, hoje, eu já \"sei\" sobre Deus a ponto de ter deixado de olhar para Ele?",
+    "proposito": "Antes de começar a tarefa mais exigente do dia, fazer uma pausa de um minuto e pedir, com palavras simples, a simplicidade de uma criança diante do Pai.",
+    "ancora": "São Josemaría, em Caminho, ao tratar da infância espiritual como condição para a intimidade com Deus",
+    "imageTheme": "Jesus exulta no Espírito Santo diante dos discípulos que retornam da missão"
+  },
+  "image": {
+    "query": "Christ with disciples teaching joy icon",
+    "title": "Jacob Parappally.jpeg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Jacob_Parappally.jpeg/1920px-Jacob_Parappally.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Jacob_Parappally.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Parappally.jpeg",
+    "artist": "Panachy",
+    "credit": "Own work",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-01T20:49:47.479Z",
+    "caracteres": 1587
+  }
+}
