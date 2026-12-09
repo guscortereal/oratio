@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-09",
+  "liturgia": "4ª feira da 2ª Semana do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Mt 11,28-30",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+    "texto": "Naquele tempo, tomou Jesus a palavra e disse: 28″Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30Pois o meu jugo é suave e o meu fardo é leve”."
+  },
+  "primeiraLeitura": {
+    "referencia": "Is 40,25-31",
+    "texto": "″Com quem haveis de me comparar, e a quem seria eu igual?”, fala o Santo. 26Levantai os olhos para o alto e vede: quem criou tudo isso? Aquele que expressa em números o exército das estrelas e a cada uma chama pelo nome: tal é a grandeza e força e poder de Deus, que nenhuma delas falta à chamada. 27Então, por que dizes, Jacó, e por que falas, Israel: “Minha vida ocultou-se da vista do Senhor e meu julgamento escapa ao do meu Deus”? 28Acaso ignoras ou não ouviste? O Senhor é o Deus eterno que criou os confins da terra; ele não falha nem se cansa, insondável é sua sabedoria; 29ele dá coragem ao desvalido e aumenta o vigor do mais fraco. 30Cansam-se as crianças e param, os jovens tropeçam e caem, 31mas os que esperam no Senhor renovam suas forças, criam asas como as águias, correm sem se cansar, caminham sem parar."
+  },
+  "reflexao": {
+    "tituloBreve": "Aprender o jugo manso",
+    "corpo": "A cena é simples e sem cenário: Jesus não convida a uma paisagem, convida a um estado da alma. \"Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos\" — e logo acrescenta o que poucos reparam: não promete tirar o fardo, promete trocar o jugo.\n\nO versículo que corta é o 29: \"aprendei de mim, que sou manso e humilde de coração\". Repare: Ele não diz \"aprendei de mim a resolver tudo\", nem \"a ter mais força\". Diz mansidão e humildade. É aí que está a raiz do cansaço que você conhece bem — não o cansaço do trabalho, que é são e até fecundo, mas aquele outro, mais fundo, de quem carrega o próprio fardo com as mãos cerradas, decidido a não precisar de ninguém, nem de Deus.\n\nSão Josemaría, em Amigos de Deus, ao falar da humildade, insiste em que ela não é se rebaixar artificialmente, mas reconhecer com simplicidade a própria pequenez diante de Deus — e é exatamente essa simplicidade que falta quando o fardo pesa demais: carregamo-lo com soberba disfarçada de responsabilidade, como se tudo dependesse só de nós.\n\nA falha que este versículo acusa não é cansar-se — é cansar-se sozinho, por teimosia de não entregar as rédeas. O jugo de Cristo é suave não porque pese pouco, mas porque é levado a dois: Ele e você, atrelados juntos. Um jugo partilhado nunca entorta o pescoço do mesmo jeito.\n\nE aqui está a esperança que fecha a ferida: você não é um empregado que precisa provar serviço, é filho. O Pai não espera eficiência, espera filiação. Recomeçar hoje a tarefa de amanhã com esse jugo — manso, humilde — já é oração antes mesmo de ajoelhar.",
+    "paraSilencio": "Que fardo você insiste em carregar sozinho, como se pedir ajuda a Deus fosse fraqueza?",
+    "proposito": "Hoje, antes de começar a tarefa mais pesada do dia, dizer em voz baixa: \"Senhor, este jugo é seu também\" — e entregar de fato um ponto concreto dessa tarefa a Ele, sem retomá-lo pela força.",
+    "ancora": "São Josemaría, em Amigos de Deus, ao tratar da humildade como reconhecimento simples e alegre da própria pequenez diante de Deus, condição para que o jugo de Cristo se torne leve.",
+    "imageTheme": "Cristo convidando os cansados a tomar seu jugo suave"
+  },
+  "image": {
+    "query": "Christ with the weary and heavy laden",
+    "title": "The life and teachings of Jesus; a critical analysis of the sources of the Gospels, together with a study of the sayings of Jesus (1894) (14592884178).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/The_life_and_teachings_of_Jesus%3B_a_critical_analysis_of_the_sources_of_the_Gospels%2C_together_with_a_study_of_the_sayings_of_Jesus_%281894%29_%2814592884178%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/2/2f/The_life_and_teachings_of_Jesus%3B_a_critical_analysis_of_the_sources_of_the_Gospels%2C_together_with_a_study_of_the_sayings_of_Jesus_%281894%29_%2814592884178%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_life_and_teachings_of_Jesus;_a_critical_analysis_of_the_sources_of_the_Gospels,_together_with_a_study_of_the_sayings_of_Jesus_(1894)_(14592884178).jpg",
+    "artist": "Internet Archive Book Images",
+    "credit": "https://www.flickr.com/photos/internetarchivebookimages/14592884178/ Source book page: https://archive.org/stream/lifeteachingsofj00roge/lifeteachingsofj00roge#page/n253/mode/1up",
+    "license": "No restrictions",
+    "licenseUrl": "https://www.flickr.com/commons/usage/"
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-09T16:23:10.059Z",
+    "caracteres": 1579
+  }
+}
