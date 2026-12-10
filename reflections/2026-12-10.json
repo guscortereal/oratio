@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "liturgia": "5ª feira da 2ª Semana do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Mt 11,11-15",
+    "titulo": "Proclamação do evangelho de Jesus Cristo segundo Mateus",
+    "texto": "Naquele tempo, disse Jesus à multidão: 11“Em verdade eu vos digo, de todos os homens que já nasceram, nenhum é maior do que João Batista. No entanto, o menor no reino dos céus é maior do que ele. 12Desde os dias de João Batista até agora, o reino dos céus sofre violência, e são os violentos que o conquistam. 13Com efeito, todos os profetas e a lei profetizaram até João. 14E se quereis aceitar, ele é o Elias que há de vir. 15Quem tem ouvidos ouça”."
+  },
+  "primeiraLeitura": {
+    "referencia": "Is 41,13-20",
+    "texto": "13Eu sou o Senhor, teu Deus, que te tomo pela mão e te digo: “Não temas; eu te ajudarei”. 14Não tenhas medo, Jacó, pobre verme, não temais, homens de Israel. Eu vos ajudarei, diz o Senhor e salvador, o santo de Israel. 15Eis que te transformei num carro novo de triturar, guarnecido de dentes de serra. Hás de triturar e despedaçar os montes e reduzirás as colinas a poeira. 16Ao expô-los ao vento, o vento os levará e o temporal os dispersará; exultarás no Senhor e te alegrarás no santo de Israel. 17Pobres e necessitados procuram água, mas não há, estão com a língua seca de sede. Eu, o Senhor, os atenderei, eu, Deus de Israel, não os abandonarei. 18Farei nascer rios nas colinas escalvadas e fontes no meio dos vales; transformarei o deserto em lagos e a terra seca em nascentes de água. 19Plantarei no deserto o cedro, a acácia e a murta e a oliveira; crescerão no ermo o pinheiro, o olmo e o cipreste juntamente, 20para que os homens vejam e saibam, considerem e compreendam que a mão do Senhor fez essas coisas e o santo de Israel tudo criou."
+  },
+  "reflexao": {
+    "tituloBreve": "A conquista dos violentos",
+    "corpo": "Jesus fala à multidão e faz o maior elogio que um homem já recebeu: nenhum nascido de mulher é maior que João Batista. E logo, sem transição suave, acrescenta algo que corta: \"desde os dias de João Batista até agora, o reino dos céus sofre violência, e são os violentos que o conquistam\" (Mt 11,12). Não é elogio à força bruta, nem à agressividade contra o próximo. É outra violência: a de quem não se contenta em esperar a santidade como quem espera a chuva cair.\n\nO Reino não é um prêmio de participação. Não se chega a Deus por inércia, por deixar a vida escorrer entre boas intenções nunca cumpridas. Exige decisão, corte, um \"basta\" dirigido à própria tibieza. São Josemaría, no espírito de Caminho, ao falar da luta interior, insiste em que a vida cristã é combate diário, pequeno, renovado a cada queda — e que a mediocridade, não o pecado reconhecido, é o verdadeiro inimigo da alma que deseja ser santa.\n\nA falha que este versículo expõe é precisa: viver adiando. Adiar a oração para quando houver silêncio, a mortificação para quando for mais fácil, o perdão para quando a mágoa esfriar sozinha. É a tibieza disfarçada de prudência, a espera disfarçada de confiança. João Batista não esperou condições ideais no deserto; agiu com o que tinha, onde estava.\n\nMas essa exigência não pesa como fardo estranho — pesa como convite de filho. Quem luta não luta para merecer o amor do Pai, luta porque já é amado e quer corresponder. Cada pequena violência contra a própria comodidade é, no fundo, um gesto de filiação: o filho que se levanta de novo, não por medo, mas porque sabe para quem volta. A mão que Isaías descreve segurando Jacó pelo medo é a mesma mão que espera o esforço de hoje, não a perfeição de ontem.",
+    "paraSilencio": "Que tibieza concreta, hoje, estou chamando de prudência?",
+    "proposito": "Escolher uma só pequena mortificação adiada há dias e cumpri-la hoje, sem esperar vontade ou momento ideal.",
+    "ancora": "São Josemaría, em Caminho, ao tratar da luta interior e da mediocridade como inimiga da santidade.",
+    "imageTheme": "Jesus fala à multidão sobre João Batista e o Reino dos céus"
+  },
+  "image": null,
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-10T17:57:39.044Z",
+    "caracteres": 1721
+  }
+}
