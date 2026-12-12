@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "liturgia": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América, Festa",
+  "cor": "Branco",
+  "evangelho": {
+    "referencia": "Lc 1, 39-47",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+    "texto": "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”. 46Então Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu Salvador”."
+  },
+  "primeiraLeitura": {
+    "referencia": "Gl 4, 4-7",
+    "texto": "Irmãos, 4quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei, 5a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva. 6E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá – ó Pai! 7Assim, já não és mais escravo, mas filho; e se és filho, és também herdeiro: tudo isso, por graça de Deus."
+  },
+  "reflexao": {
+    "tituloBreve": "A pressa que é amor",
+    "corpo": "Maria acaba de receber a notícia mais alta que uma criatura pode receber. Poderia ficar recolhida, saboreando o mistério. Mas o texto diz algo preciso: \"partiu... dirigindo-se, apressadamente, a uma cidade da Judeia\" (Lc 1,39). Não há demora entre a graça recebida e o serviço prestado. A fé, quando é verdadeira, não se fecha sobre si mesma: transborda em pés que caminham.\n\nEsta é a única ideia a reter hoje: a caridade autêntica tem pressa. Não a pressa nervosa de quem foge de si, mas a diligência serena de quem já não se pertence. São Josemaría, ao comentar este mistério no Santo Rosário, insiste em que Maria não enviou um mensageiro nem esperou ser procurada: foi ela quem se moveu, por delicadeza, para servir a prima idosa e grávida. A fé verdadeira se traduz sempre em gesto concreto, não em sentimento guardado.\n\nAqui está a falha que este versículo acusa, e é comum: confundimos vida espiritual com estado de alma. Rezamos, nos emocionamos, sentimos a presença de Deus — e paramos aí, sem que isso vire telefonema, visita, favor, presença junto de quem precisa. A oração que não desce aos pés torna-se esteticismo religioso.\n\nMas não há ferida sem remédio. Se você hoje reconhece essa distância entre o que sente e o que faz, não é motivo de desânimo: é convite. Você é filho, não escravo da Lei — como lembra Paulo aos Gálatas —, e filho que ama se move por amor, não por obrigação. Isabel foi visitada porque Maria, cheia de Deus, não soube ficar parada. A mesma graça que você recebeu na Eucaristia ou na oração desta manhã pede pernas, não apenas sentimentos.",
+    "paraSilencio": "Que visita — simples, concreta, pequena — você tem adiado sob o disfarce de uma prudência que, no fundo, é comodidade?",
+    "proposito": "Hoje, antes de dormir, realizar um gesto concreto de caridade que vinha sendo adiado: uma ligação, uma visita, uma ajuda — sem esperar sentir vontade para fazê-lo.",
+    "ancora": "São Josemaría, Santo Rosário, segundo mistério gozoso (a Visitação) — sobre a prontidão e delicadeza de Maria ao sair ao encontro de quem precisava dela",
+    "imageTheme": "A Visitação: Maria chega apressada à casa de Isabel, que exclama bendita"
+  },
+  "image": {
+    "query": "Visitation Mary and Elizabeth painting",
+    "title": "The Visitation of Mary to Elizabeth. Watercolour painting. Wellcome V0034594.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/The_Visitation_of_Mary_to_Elizabeth._Watercolour_painting._Wellcome_V0034594.jpg/1920px-The_Visitation_of_Mary_to_Elizabeth._Watercolour_painting._Wellcome_V0034594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/e/ee/The_Visitation_of_Mary_to_Elizabeth._Watercolour_painting._Wellcome_V0034594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Visitation_of_Mary_to_Elizabeth._Watercolour_painting._Wellcome_V0034594.jpg",
+    "artist": "Autor desconhecido",
+    "credit": "https://wellcomeimages.org/indexplus/obf_images/5d/57/3f20ae2ed1ac91d853bf5a6aed53.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0034594.html Wellcome Collection gallery (2018-04-05): https://wellcomecollection.org/works/b3khjseq CC-BY-4.0",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-12T03:40:23.012Z",
+    "caracteres": 1577
+  }
+}
