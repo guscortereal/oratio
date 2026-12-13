@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-13",
+  "liturgia": "3º Domingo do Advento",
+  "cor": "Rosa",
+  "evangelho": {
+    "referencia": "Jo 1,6-8.19-28",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+    "texto": "6Surgiu um homem enviado por Deus; seu nome era João. 7Ele veio como testemunha para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8Ele não era a luz, mas veio para dar testemunho da luz. 19Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: “Quem és tu?” 20João confessou e não negou. Confessou: “Eu não sou o Messias”. 21Eles perguntaram: “Quem és, então? És tu Elias?” João respondeu: “Não sou”. Eles perguntaram: “És o profeta?” Ele respondeu: “Não”. 22Perguntaram então: “Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?” 23João declarou: “Eu sou a voz que grita no deserto: ‘Aplainai o caminho do Senhor’, conforme disse o profeta Isaías”. 24Ora, os que tinham sido enviados pertenciam aos fariseus 25e perguntaram: “Por que então andas batizando se não és o Messias, nem Elias, nem o profeta?” 26João respondeu: “Eu batizo com água; mas no meio de vós está aquele que vós não conheceis 27e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias”. 28Isso aconteceu em Betânia, além do Jordão, onde João estava batizando."
+  },
+  "primeiraLeitura": {
+    "referencia": "Is 61,1-2.10-11",
+    "texto": "O espírito do Senhor Deus está sobre mim, porque o Senhor me ungiu; enviou-me para dar a boa-nova aos humildes, curar as feridas da alma, pregar a redenção para os cativos e a liberdade para os que estão presos; 2para proclamar o tempo da graça do Senhor. 10Exulto de alegria no Senhor e minha alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como um noivo com sua coroa ou uma noiva com suas joias. 11Assim como a terra faz brotar a planta e o jardim faz germinar a semente, assim o Senhor Deus fará germinar a justiça e a sua glória diante de todas as nações."
+  },
+  "reflexao": {
+    "tituloBreve": "Testemunha, não a luz",
+    "corpo": "Betânia, além do Jordão. Sacerdotes e levitas chegam com uma pergunta que é quase uma armadilha: \"Quem és tu?\" É fácil imaginar a tentação que paira no ar — um homem com multidões ao redor, batizando, falando com autoridade, poderia muito bem deixar crescer a ambiguidade, insinuar-se como alguém maior. João não hesita: \"Eu não sou o Messias\" (Jo 1,20). E o evangelista já havia cravado, antes mesmo do interrogatório, a chave de tudo: \"Ele não era a luz, mas veio para dar testemunho da luz\" (Jo 1,8).\n\nAí está o corte: João sabe exatamente o que não é. E é essa clareza sobre o que não é que lhe dá liberdade total para apontar, sem disputar o centro, para Aquele que vem depois dele. Não há amargura em dizer \"não mereço desamarrar a correia de suas sandálias\" — há júbilo.\n\nSão Josemaría, ao falar da humildade em Amigos de Deus, recorda que o cristão há de ser como o vidro que deixa passar a luz sem a reter para si, desaparecendo para que se veja apenas aquilo que ilumina. É precisamente o que falta tantas vezes na vida comum: no trabalho bem-feito, na casa bem cuidada, no conselho dado a um filho ou a um colega, desliza-se facilmente da testemunha para o protagonista. Quer-se ser reconhecido, citado, indispensável — e a luz que devia atravessar-nos fica retida, embaçada pela própria vaidade.\n\nO Advento desmonta essa confusão com ternura: não fomos enviados para brilhar, mas para apontar. E isso não humilha — liberta. Porque a alegria do filho de Deus não está em ocupar o centro, mas em saber-se amado o bastante para poder ceder o lugar sem medo de desaparecer. Quem é filho não precisa ser luz: basta-lhe testemunhá-la com a vida inteira.",
+    "paraSilencio": "Em que momento de hoje quis eu ser visto, em vez de apenas apontar?",
+    "proposito": "Hoje, numa tarefa concreta do trabalho ou da família, fazer o bem sem buscar que ninguém note que fui eu quem fez.",
+    "ancora": "São Josemaría, em Amigos de Deus, ao tratar da humildade — a imagem do cristão como vidraça que deixa passar a luz sem retê-la para si",
+    "imageTheme": "João Batista interrogado pelos sacerdotes e levitas às margens do Jordão, testemunhando a luz que vem"
+  },
+  "image": null,
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-13T03:19:35.421Z",
+    "caracteres": 1659
+  }
+}
