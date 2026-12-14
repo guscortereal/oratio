@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14",
+  "liturgia": "São João da Cruz, presbítero e doutor da Igreja, Memória",
+  "cor": "Branco",
+  "evangelho": {
+    "referencia": "Mt 21,23-27",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+    "texto": "Naquele tempo, 23Jesus voltou ao templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: “Com que autoridade fazes essas coisas? Quem te deu tal autoridade?” 24Jesus respondeu-lhes: “Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço essas coisas. 25Donde vinha o batismo de João? Do céu ou dos homens?” Eles refletiam entre si: “Se dissermos ‘do céu’, ele nos dirá: ‘Por que não acreditastes nele?’ 26Se dissermos ‘dos homens’, temos medo do povo, pois todos têm João Batista na conta de profeta”. 27Eles então responderam a Jesus: “Não sabemos”. Ao que Jesus também respondeu: “Eu também não vos direi com que autoridade faço essas coisas”."
+  },
+  "primeiraLeitura": {
+    "referencia": "Nm 24,2-7.15-17",
+    "texto": "Naqueles dias, 2Balaão levantou os olhos e viu Israel acampado por tribos. O espírito de Deus veio sobre ele, 3e Balaão pronunciou seu poema: “Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos; 4oráculo daquele que ouve as palavras de Deus, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem. 5Como são belas as tuas tendas, ó Jacó, e as tuas moradas, ó Israel! 6Elas se estendem como vales, como jardins ao longo de um rio, como aloés que o Senhor plantou, como cedros junto das águas. 7A água transborda de seus cântaros, e sua semente é ricamente regada. Seu rei é mais poderoso do que Agag, seu reino está em ascensão”. 15E Balaão continuou pronunciando o seu poema: “Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos, 16oráculo daquele que ouve as palavras de Deus e conhece os pensamentos do Altíssimo, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem. 17Eu o vejo, mas não agora; e o contemplo, mas não de perto. Uma estrela sai de Jacó, e um cetro se levanta de Israel”."
+  },
+  "reflexao": {
+    "tituloBreve": "O medo de saber a verdade",
+    "corpo": "Jesus está no templo, ensinando. Os sumos sacerdotes e os anciãos não vêm para aprender: vêm para medir forças. A pergunta sobre a autoridade é uma armadilha, e Jesus a desarma com outra pergunta, sobre João Batista. E então acontece algo decisivo: eles não discutem se o batismo de João vinha do céu ou dos homens — discutem o que lhes custará cada resposta. “Se dissermos... se dissermos...”. Calculam consequências, não verdade. E concluem: “Não sabemos” (v. 27).\n\nMas sabiam. A mentira não está na ignorância — está em fingi-la para não pagar o preço de crer. É a falha mais sutil e mais comum: não a dúvida honesta, mas a dúvida fabricada como refúgio, quando a verdade exigiria mudar de vida, perder prestígio, admitir um erro diante de alguém, corrigir um rumo no trabalho ou em casa. Quantas vezes o “não sei” que dizemos — a nós mesmos, antes de a qualquer outro — é apenas medo disfarçado de prudência.\n\nSão Josemaría, no espírito de Caminho, ao falar da sinceridade, insiste em que a alma que ora não pode negociar com a verdade: prefere a luz que acusa à escuridão que acomoda, porque só a verdade reconhecida abre caminho à graça. Os chefes do templo fecharam essa porta com um cálculo. Jesus não forçou a entrada: respeitou a liberdade deles, e calou.\n\nNão é isso que teu Pai Deus quer de ti. Ele não espera cálculos nem respostas seguras; espera um coração que, mesmo tremendo, diga a verdade que vê — porque é filho, e um filho não precisa calcular diante do Pai, só confiar e recomeçar quantas vezes for preciso. A misericórdia já está à tua espera, antes mesmo que perguntes.",
+    "paraSilencio": "Que verdade sobre mim mesmo tenho evitado admitir, calculando o que ela me custaria?",
+    "proposito": "Hoje, diante de uma pequena decisão em que calculo as consequências antes de reconhecer o que é certo, escolherei nomear a verdade primeiro, mesmo em silêncio, diante de Deus.",
+    "ancora": "São Josemaría, em Caminho, no espírito dos pontos sobre a sinceridade: a alma que ama a verdade não teme que ela a acuse, porque só assim se abre à graça que transforma.",
+    "imageTheme": "Jesus no templo questionado pelos sumos sacerdotes e anciãos sobre sua autoridade"
+  },
+  "image": {
+    "query": "Christ questioned by priests temple painting",
+    "title": "Follower of Jean Pénicaud III - Presentation in the Temple - Walters 44123.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Follower_of_Jean_P%C3%A9nicaud_III_-_Presentation_in_the_Temple_-_Walters_44123.jpg/1920px-Follower_of_Jean_P%C3%A9nicaud_III_-_Presentation_in_the_Temple_-_Walters_44123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Follower_of_Jean_P%C3%A9nicaud_III_-_Presentation_in_the_Temple_-_Walters_44123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Follower_of_Jean_P%C3%A9nicaud_III_-_Presentation_in_the_Temple_-_Walters_44123.jpg",
+    "artist": "Follower of Jean Pénicaud III",
+    "credit": "Walters Art Museum: Home page Info about artwork",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-14T18:57:41.217Z",
+    "caracteres": 1593
+  }
+}
