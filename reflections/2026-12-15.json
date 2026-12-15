@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-15",
+  "liturgia": "3ª feira da 3ª Semana do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Mt 21,28-32",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+    "texto": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e aos anciãos do povo: 28“Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: ‘Filho, vai trabalhar hoje na vinha!’ 29O filho respondeu: ‘Não quero’. Mas depois mudou de opinião e foi. 30O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: ‘Sim, senhor, eu vou’. Mas não foi. 31Qual dos dois fez a vontade do pai?” Os sumos sacerdotes e os anciãos do povo responderam: “O primeiro”. Então Jesus lhes disse: “Em verdade vos digo que os publicanos e as prostitutas vos precedem no Reino de Deus. 32Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele”."
+  },
+  "primeiraLeitura": {
+    "referencia": "Sf 3,1-2.9-13",
+    "texto": "Assim fala o Senhor: 1“Ai de ti, rebelde e desonrada, cidade desumana. 2Ela não prestou ouvidos ao apelo, não aceitou a correção; não teve confiança no Senhor nem se aproximou de seu Deus. 9Darei aos povos, nesse tempo, lábios purificados, para que todos invoquem o nome do Senhor e lhe prestem culto em união de esforços. 10Desde além-rios da Etiópia, os que me adoram, os dispersos do meu povo, me trarão suas oferendas. 11Naquele dia, não terás de envergonhar-te por causa de todas as tuas obras com que prevaricaste contra mim; pois eu afastarei do teu meio teus fanfarrões arrogantes, e não continuarás a fazer de meu santo monte motivo de tuas vanglórias. 12E deixarei entre vós um punhado de homens humildes e pobres”. E no nome do Senhor porá sua esperança o resto de Israel. 13Eles não cometerão iniquidades nem falarão mentiras; não se encontrará em sua boca uma língua enganadora; serão apascentados e repousarão, e ninguém os molestará."
+  },
+  "reflexao": {
+    "tituloBreve": "O sim que não vai à vinha",
+    "corpo": "Dois filhos, uma só vinha. O primeiro diz não e vai; o segundo diz sim e fica. Jesus não pergunta quem foi mais educado ao responder, mas quem fez a vontade do pai. Essa é a fenda que o Evangelho abre diante dos chefes dos sacerdotes — e diante de nós: a vinha não se trabalha com palavras, trabalha-se com as mãos.\n\nVeja de perto o versículo 29: o filho \"respondeu: não quero. Mas depois mudou de opinião e foi\". Não é elogiado por ter dito não — é elogiado por ter ido, apesar do não dito antes. A conversão real não é a que começa bonita, é a que termina na vinha, suada, cumprida.\n\nNo espírito de Caminho, ao tratar da coerência entre o que se professa e o que se vive, São Josemaría insiste em que o amor de Deus não se mede por palavras bonitas, mas por obras concretas, feitas com amor até o fim. É exatamente isso que fere os sumos sacerdotes: eles sempre disseram sim a Deus, conheciam a Lei de cor — mas quando João veio no caminho da justiça, não foram. Publicanos e prostitutas, que tinham dito não com a vida inteira, foram quando ouviram o chamado.\n\nA falha que este versículo acusa é sutilíssima e comum: o sim fácil das boas intenções — na oração que se promete e se adia, no propósito do exame que se repete sem nunca chegar à vinha concreta do trabalho, da família, do dever de hoje. Dizer sim a Deus de manhã e não aparecer à tarde.\n\nMas o Pai da parábola não deixa de ser Pai nem do filho que disse não primeiro. Ele conta com o nosso recomeço mais do que com a nossa perfeição de resposta. Filho que se arrepende e vai: eis a santidade possível, hoje, para quem ainda está a tempo de levantar-se e entrar na vinha.",
+    "paraSilencio": "Hoje, em que ponto da minha vida eu disse sim a Deus e ainda não fui à vinha?",
+    "proposito": "Escolher uma só tarefa adiada do dever de estado — pequena, concreta — e cumpri-la hoje mesmo, sem mais palavras.",
+    "ancora": "No espírito de Caminho, de São Josemaría Escrivá, ao tratar da coerência entre fé e vida: o amor de Deus se prova em obras, não em palavras.",
+    "imageTheme": "A parábola dos dois filhos chamados a trabalhar na vinha"
+  },
+  "image": {
+    "query": "parable of the two sons vineyard painting",
+    "title": "Brooklyn Museum - The Son of the Vineyard (Le fils de la vigne) - James Tissot.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Brooklyn_Museum_-_The_Son_of_the_Vineyard_%28Le_fils_de_la_vigne%29_-_James_Tissot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/5/52/Brooklyn_Museum_-_The_Son_of_the_Vineyard_%28Le_fils_de_la_vigne%29_-_James_Tissot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Son_of_the_Vineyard_(Le_fils_de_la_vigne)_-_James_Tissot.jpg",
+    "artist": "James Tissot",
+    "credit": "Online Collection of Brooklyn Museum; Photo: Brooklyn Museum, 2007, 00.159.139_PS2.jpg",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-15T03:59:35.411Z",
+    "caracteres": 1635
+  }
+}
