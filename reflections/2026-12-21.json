@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-21",
+  "liturgia": "2ª feira da 4ª Semana do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Lc 1,39-45",
+    "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
+    "texto": "39Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre, e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”."
+  },
+  "primeiraLeitura": {
+    "referencia": "Ct 2,8-14",
+    "texto": "É a voz do meu amado! Eis que ele vem saltando pelos montes, pulando sobre as colinas. 9O meu amado parece uma gazela ou um cervo ainda novo. Eis que ele está de pé atrás de nossa parede, espiando pelas janelas, observando através das grades. 10O meu amado me fala, dizendo: “Levanta-te, minha amada, minha rola, formosa minha, e vem! 11O inverno já passou, as chuvas pararam e já se foram. 12No campo aparecem as flores, chegou o tempo das canções, a rola já faz ouvir seu canto em nossa terra. 13Da figueira brotam os primeiros frutos, soltam perfume as vinhas em flor. Levanta-te, minha amada, formosa minha, e vem! 14Minha rola, que moras nas fendas da rocha, no esconderijo escarpado, mostra-me teu rosto, deixa-me ouvir tua voz! Pois a tua voz é tão doce, e gracioso o teu semblante”."
+  },
+  "reflexao": {
+    "tituloBreve": "A pressa da caridade",
+    "corpo": "Maria acaba de receber a maior notícia que uma criatura jamais recebeu: será a Mãe de Deus. E o que ela faz com essa graça imensa? Não a guarda para si, não a saboreia em silêncio por dias. O texto é claro e quase abrupto: ela \"partiu apressadamente\" (Lc 1,39). A fé verdadeira, assim que toca a alma, produz movimento. Não espera a ocasião perfeita, não aguarda sentir-se preparada: parte.\n\nIsabel reconhece nesse gesto a visita do próprio Senhor: \"Como posso merecer que a mãe do meu Senhor me venha visitar?\" (v.43). A pressa de Maria não é agitação nervosa; é caridade que não sabe esperar quando há um irmão a servir.\n\nNo espírito de Caminho, São Josemaría costuma advertir que a vontade de Deus não se cumpre amanhã, mas agora, porque adiar o bem que se pode fazer hoje é já uma pequena infidelidade disfarçada de prudência.\n\nAqui está a ferida que este Evangelho expõe sem rodeios: quantas vezes sabemos exatamente o que a caridade pede — aquele telefonema, aquela visita, aquele perdão, aquele gesto de atenção no trabalho ou em casa — e o adiamos, não por impossibilidade real, mas porque esperamos um momento mais cômodo que nunca chega. Chamamos isso de prudência; às vezes é apenas tibieza disfarçada.\n\nMaria não calculou riscos nem esperou se sentir disposta. Partiu porque amava, e o amor filial não precisa de muito tempo para decidir-se. Ela age como Filha, confiando que o Pai sustenta cada passo apressado pelos montes da Judeia.\n\nSe hoje reconhecemos que adiamos o bem possível, isso não é motivo para desânimo, mas para recomeçar com a mesma pressa de Maria — sabendo que também nós somos filhos amados, e que a graça que move para o bem é sempre nova a cada manhã.",
+    "paraSilencio": "O que, concretamente, você tem adiado fazer que a caridade pede que seja feito hoje?",
+    "proposito": "Hoje, sem esperar o momento mais cômodo, cumprirei um gesto de caridade que venho adiando — uma ligação, um pedido de perdão ou uma visita.",
+    "ancora": "No espírito de Caminho, ao tratar da diligência em cumprir a vontade de Deus: São Josemaría insiste que a santidade não se atrasa — o bem que se pode fazer agora não deve ficar para depois.",
+    "imageTheme": "A Visitação: Maria chega apressada à casa de Isabel"
+  },
+  "image": {
+    "query": "Virgin Mary visits Elizabeth classical art",
+    "title": "De Champaigne, Philippe, The Visitation, 1643-48.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/De_Champaigne%2C_Philippe%2C_The_Visitation%2C_1643-48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/a/ab/De_Champaigne%2C_Philippe%2C_The_Visitation%2C_1643-48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:De_Champaigne,_Philippe,_The_Visitation,_1643-48.jpg",
+    "artist": "Philippe de Champaigne",
+    "credit": "Princeton University Art Museum",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-21T10:22:47.347Z",
+    "caracteres": 1685
+  }
+}
