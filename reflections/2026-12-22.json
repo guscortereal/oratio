@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-22",
+  "liturgia": "3ª feira da 4ª Semana do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Lc 1,46-56",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+    "texto": "Naquele tempo, 46Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu salvador, 48porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50e sua misericórdia se estende, de geração em geração, a todos os que o temem. 51Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52Derrubou do trono os poderosos e elevou os humildes. 53Encheu de bens os famintos e despediu os ricos de mãos vazias. 54Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55conforme prometera aos nossos pais, em favor de Abraão e de sua descendência para sempre”. 56Maria ficou três meses com Isabel; depois voltou para casa."
+  },
+  "primeiraLeitura": {
+    "referencia": "1Sm 1,24-28",
+    "texto": "Naqueles dias, 24Ana, logo que o desmamou, levou consigo Samuel à casa do Senhor, em Silo, e mais um novilho de três anos, três arrobas de farinha e um odre de vinho. O menino, porém, era ainda uma criança. 25Depois de sacrificarem o novilho, apresentaram o menino a Eli. 26E Ana disse-lhe: “Ouve, meu senhor, por tua vida, eu sou a mulher que esteve aqui orando ao Senhor, na tua presença. 27Eis o menino por quem eu pedi, e o Senhor ouviu a minha súplica. 28Portanto, eu também o ofereço ao Senhor, a fim de que só a ele sirva em todos os dias da sua vida”. E adoraram o Senhor."
+  },
+  "reflexao": {
+    "tituloBreve": "Deus olha a pequenez",
+    "corpo": "Maria está em casa de Isabel, depois de uma viagem apressada pelas montanhas da Judeia. Ninguém a viu partir, ninguém noticiou sua chegada. E é precisamente ali, no serviço escondido de quem ajuda uma prima grávida e idosa, que explode o cântico mais alto já pronunciado por lábios humanos.\n\nMas repare no que Maria canta: não celebra o que fez, celebra o que Deus fez nela. \"Olhou para a humildade de sua serva\" (Lc 1,48). A grandeza do Magnificat não nasce de méritos exibidos, nasce de um olhar divino pousado sobre a pequenez reconhecida. Maria não se gloria de sua missão; glória-se de ter sido vista por Deus exatamente onde era nada.\n\nSão Josemaría insiste, no espírito de Caminho, que a humildade é o fundamento de toda vida interior sólida — não como autodepreciação, mas como verdade: saber-se pequeno diante de Deus e, por isso mesmo, capaz de deixar que Ele faça grandes coisas.\n\nAqui está a ferida que este versículo expõe: quantas vezes você mede seu valor pelo que é notado, aplaudido, reconhecido — e sofre quando o trabalho de cada dia passa despercebido, quando o esforço em casa ou no escritório não rende elogio algum? Essa fome de ser visto pelos homens é exatamente o oposto do que Maria canta. Ela se alegra porque foi vista por Deus no esconderijo, não pelos homens na praça.\n\nMas não há aqui motivo para desalento, e sim para filiação: o mesmo Pai que olhou a humildade de uma jovem desconhecida de Nazaré olha, agora, o seu trabalho escondido, sua fadiga sem plateia, seu recomeço depois de cada queda. Nada do que se faz por amor a Ele se perde na invisibilidade — tudo é visto, tudo é contado, tudo pode tornar-se Magnificat.",
+    "paraSilencio": "O que em mim ainda busca ser visto pelos homens, quando poderia simplesmente deixar-se olhar por Deus?",
+    "proposito": "Hoje, ao concluir uma tarefa que ninguém vai notar, ofereça-a em silêncio ao Pai, sem comentar com ninguém o esforço que custou.",
+    "ancora": "Em Caminho, ao tratar da humildade como fundamento da vida interior, São Josemaría ensina que reconhecer a própria pequenez diante de Deus é o que abre espaço para que Ele realize grandes obras na alma (escriva.org/pt-br).",
+    "imageTheme": "Visitação — Maria canta o Magnificat na casa de Isabel"
+  },
+  "image": {
+    "query": "Visitation of the Virgin Mary painting",
+    "title": "Peter Paul Rubens - Visitation of Virgin Mary - DO 4602 - National Gallery Prague.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Peter_Paul_Rubens_-_Visitation_of_Virgin_Mary_-_DO_4602_-_National_Gallery_Prague.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Peter_Paul_Rubens_-_Visitation_of_Virgin_Mary_-_DO_4602_-_National_Gallery_Prague.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Visitation_of_Virgin_Mary_-_DO_4602_-_National_Gallery_Prague.jpg",
+    "artist": "Peter Paul Rubens",
+    "credit": "National Gallery Prague",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-22T10:00:30.417Z",
+    "caracteres": 1653
+  }
+}
