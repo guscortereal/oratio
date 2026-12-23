@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23",
+  "liturgia": "4ª feira da 4ª Semana do Advento",
+  "cor": "Roxo",
+  "evangelho": {
+    "referencia": "Lc 1,57-66",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+    "texto": "57Completou-se o tempo da gravidez de Isabel, e ela deu à luz um filho. 58Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel e alegraram-se com ela. 59No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias. 60A mãe, porém, disse: “Não! Ele vai chamar-se João”. 61Os outros disseram: “Não existe nenhum parente teu com esse nome!” 62Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse. 63Zacarias pediu uma tabuinha e escreveu: “João é o seu nome”. 64No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou e ele começou a louvar a Deus. 65Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. 66E todos os que ouviam a notícia ficavam pensando: “O que virá a ser este menino?” De fato, a mão do Senhor estava com ele."
+  },
+  "primeiraLeitura": {
+    "referencia": "Ml 3,1-4.23-24",
+    "texto": "Assim fala o Senhor Deus: 1“Eis que envio meu anjo, e ele há de preparar o caminho para mim; logo chegará ao seu templo o Dominador, que tentais encontrar, e o anjo da aliança, que desejais. Ei-lo que vem, diz o Senhor dos exércitos; 2e quem poderá fazer-lhe frente no dia de sua chegada? E quem poderá resistir-lhe quando ele aparecer? Ele é como o fogo da forja e como a barrela dos lavadeiros; 3e estará a postos, como para fazer derreter e purificar a prata: assim ele purificará os filhos de Levi e os refinará como ouro e como prata, e eles poderão assim fazer oferendas justas ao Senhor. 4Será então aceitável ao Senhor a oblação de Judá e de Jerusalém, como nos primeiros tempos e nos anos antigos. 23Eis que eu vos enviarei o profeta Elias, antes que venha o dia do Senhor, dia grande e terrível; 24o coração dos pais há de voltar-se para os filhos, e o coração dos filhos para seus pais, para que eu não intervenha, ferindo de maldição a vossa terra”."
+  },
+  "reflexao": {
+    "tituloBreve": "João é o seu nome",
+    "corpo": "A casa está cheia de vizinhos e parentes. É o oitavo dia, dia da circuncisão, dia de dar nome. A tradição manda: chame-se Zacarias, como o pai. Isabel, porém, corta a corrente da conveniência com uma única palavra: \"Não! Ele vai chamar-se João.\" Os outros insistem, apelam à lógica da família: \"Não existe nenhum parente teu com esse nome.\" Fazem sinais a Zacarias, esperando que o pai, mudo há nove meses, resolva a questão a favor do costume.\n\nMas Zacarias pede a tabuinha e escreve: \"João é o seu nome.\" Não inventa, não negocia, não suaviza para agradar a sala cheia de gente que espera outra resposta. Apenas confirma, por escrito, o que já tinha recebido no templo, em silêncio, meses antes. E no mesmo instante sua boca se abre.\n\nEis o corte do versículo: a língua de Zacarias só se solta quando ele é fiel àquilo que ouviu de Deus contra a opinião de todos os presentes. A fidelidade não se mede pelo aplauso da sala; mede-se pela coerência entre o que se recebeu na oração e o que se sustenta diante dos outros, ainda que pareça estranho, ainda que quebre o costume da casa.\n\nSão Josemaría, em Caminho, ao tratar da formação do caráter cristão, adverte que não se deve viver acovardado pelo \"que vão dizer\", decidindo a vida pela pressão alheia em vez de pela fidelidade ao que Deus pede em particular. É exatamente a tentação desta cena: deixar que a família, o grupo, o costume, escolham por nós o nome — isto é, a identidade — que só a Deus cabe dar.\n\nQuantas vezes, no trabalho, em casa, numa decisão pequena de consciência, sabemos exatamente o que Deus nos pediu no silêncio, e ainda assim cedemos ao sinal de quem espera a resposta de sempre. A mudez não é castigo definitivo: é tempo de gestação da obediência. E a mão do Senhor estava com o menino — como estará com toda alma que, mesmo tarde, escreve na tabuinha a palavra que não ousava dizer em voz alta.",
+    "paraSilencio": "Que palavra de Deus, recebida no silêncio, você ainda não teve coragem de escrever diante dos que esperam de você a resposta de sempre?",
+    "proposito": "Hoje, diante de uma pequena decisão em que a opinião alheia pesa mais do que deveria, escolher conscientemente o que você sabe ser fiel a Deus — e não ao costume da sala.",
+    "ancora": "São Josemaría, em Caminho, ao falar da formação da personalidade cristã, insiste em que não se deve viver amedrontado pelo \"que dirão\", mas fiel à palavra recebida de Deus, ainda que contrarie o parecer comum.",
+    "imageTheme": "Zacarias escreve o nome de João na tabuinha diante dos vizinhos espantados"
+  },
+  "image": {
+    "query": "birth of John the Baptist altarpiece",
+    "title": "Master of the St. John's Altarpiece 001.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Master_of_the_St._John%27s_Altarpiece_001.jpg/1920px-Master_of_the_St._John%27s_Altarpiece_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Master_of_the_St._John%27s_Altarpiece_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Master_of_the_St._John%27s_Altarpiece_001.jpg",
+    "artist": "Master of the St. John's Altarpiece",
+    "credit": "collectie.boijmans.nl : Home : Info : Pic",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-23T09:48:08.692Z",
+    "caracteres": 1883
+  }
+}
