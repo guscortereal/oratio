@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-26",
+  "liturgia": "Santo Estêvão, protomártir, Festa",
+  "cor": "Vermelho",
+  "evangelho": {
+    "referencia": "Mt 10, 17-22",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
+    "texto": "Naquele tempo, disse Jesus aos seus apóstolos: 17“Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas. 18Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações. 19Quando vos entregarem, não fiqueis preocupados como falar ou o que dizer. Então naquele momento vos será indicado o que deveis dizer. 20Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós. 21O irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão. 22Vós sereis odiados por todos, por causa do meu nome. Mas quem perseverar até o fim, esse será salvo."
+  },
+  "primeiraLeitura": {
+    "referencia": "At 6, 8-10; 7, 54-59",
+    "texto": "8Naqueles dias, Estêvão, cheio de graça e poder, fazia prodígios e grandes sinais entre o povo. 9Mas alguns membros da chamada Sinagoga dos Libertos, junto com cirenenses e alexandrinos, e alguns da Cilícia e da Ásia, começaram a discutir com Estêvão. 10Porém, não conseguiam resistir à sabedoria e ao Espírito com que ele falava. 7, 54Ao ouvir essas palavras, eles ficaram enfurecidos e rangeram os dentes contra Estêvão. 55Estêvão, cheio do Espírito Santo, olhou para o céu e viu a glória de Deus e Jesus, de pé, à direita de Deus. 56E disse: “Estou vendo o céu aberto, e o Filho do Homem, de pé, à direita de Deus”. 57Mas eles, dando grandes gritos e, tapando os ouvidos, avançaram todos juntos contra Estêvão; 58arrastaram-no para fora da cidade e começaram a apedrejá-lo. As testemunhas deixaram suas vestes aos pés de um jovem, chamado Saulo. 59Enquanto o apedrejavam, Estêvão clamou dizendo: “Senhor Jesus, acolhe o meu espírito”."
+  },
+  "reflexao": {
+    "tituloBreve": "Não vos preocupeis em falar",
+    "corpo": "A cena é de envio e de ameaça ao mesmo tempo. Jesus manda os Doze ao mundo e, no mesmo discurso, anuncia tribunais, açoites, traições de sangue. Não suaviza nada. Mas no meio da tempestade prometida há uma palavra que corta: \"não fiqueis preocupados como falar ou o que dizer... não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós\" (Mt 10,19-20).\n\nRepare no que Jesus não promete: não promete que a perseguição será leve, nem que você terá argumentos brilhantes guardados de antemão. Promete companhia. A palavra certa nascerá na hora, porque quem fala é o Espírito do Pai — não um recurso próprio, mas uma filiação em ação.\n\nSanto Estêvão é a prova viva disso: não tinha discurso ensaiado diante do Sinédrio enfurecido; tinha o rosto voltado para o céu aberto e a serenidade de quem já não defende a si mesmo, mas entrega o espírito.\n\nAqui está a falha que o versículo acusa, e é comum: a ansiedade de controlar antecipadamente cada discussão, cada reunião difícil, cada conversa que tememos — ensaiando réplicas, roendo-se por dentro, confiando mais na própria lábia do que na graça que será dada no instante exato. São Josemaría, ao falar da confiança filial em Deus, insiste — no espírito de Caminho — em que nos deixemos conduzir como instrumentos nas mãos do Espírito Santo, sem a tensão de quem quer resolver tudo pelas próprias forças, porque é o Pai quem age através de quem se abandona.\n\nSe hoje você se pega ensaiando defesas mentais contra quem o contradiz ou o hostiliza, pare: não é covardia confiar, é filiação. O Pai não falhará na hora certa. Ele nunca abandona um filho que se entrega.",
+    "paraSilencio": "Em que conversa ou conflito de hoje você está tentando controlar tudo pela própria força, em vez de deixar espaço para o Espírito falar através de você?",
+    "proposito": "Antes de uma conversa difícil prevista para hoje, fazer uma breve oração de abandono — \"Senhor Jesus, acolhe o meu espírito\" — em vez de ensaiar mentalmente a defesa.",
+    "ancora": "São Josemaría, em Caminho, ao tratar da confiança e do abandono em Deus Pai, insiste em que nos deixemos conduzir como instrumentos dóceis nas mãos do Espírito Santo, sem a ansiedade de resolver tudo pelas próprias forças.",
+    "imageTheme": "Santo Estêvão apedrejado, olhando o céu aberto"
+  },
+  "image": {
+    "query": "Stoning of Saint Stephen painting",
+    "title": "Baldung Stoning of St Stephen.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Baldung_Stoning_of_St_Stephen.jpg/1920px-Baldung_Stoning_of_St_Stephen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Baldung_Stoning_of_St_Stephen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Baldung_Stoning_of_St_Stephen.jpg",
+    "artist": "Hans Baldung Grien",
+    "credit": "La Tribune de l'art Photographer: Mathieu Bertola",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-26T09:43:20.800Z",
+    "caracteres": 1649
+  }
+}
