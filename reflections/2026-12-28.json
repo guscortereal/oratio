@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-28",
+  "liturgia": "Os Santos Inocentes, mártires, Festa",
+  "cor": "Vermelho",
+  "evangelho": {
+    "referencia": "Mt 2, 13-18",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
+    "texto": "13Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo”. 14José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. 15Ali ficou até a morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: “Do Egito chamei o meu Filho”. 16Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos. 17Então se cumpriu o que foi dito pelo profeta Jeremias: 18“Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais”."
+  },
+  "primeiraLeitura": {
+    "referencia": "1Jo 1, 5–2, 2",
+    "texto": "5Caríssimos, a mensagem, que ouvimos de Jesus Cristo e vos anunciamos, é esta: Deus é luz e nele não há trevas. 6Se dissermos que estamos em comunhão com ele, mas andamos nas trevas, estamos mentindo e não nos guiamos pela verdade. 7Mas, se andamos na luz, como ele está na luz, então estamos em comunhão uns com os outros, e o sangue de seu Filho Jesus nos purifica de todo pecado. 8Se dissermos que não temos pecado, estamo-nos enganando a nós mesmos, e a verdade não está dentro de nós. 9Se reconhecermos nossos pecados, então Deus se mostra fiel e justo, para nos perdoar os pecados e nos purificar de toda culpa. 10Se dissermos que nunca pecamos, fazemos dele um mentiroso e sua palavra não está dentro de nós. 2, 1Meus filhinhos, escrevo isto para que não pequeis. No entanto, se alguém pecar, temos junto do Pai um Defensor: Jesus Cristo, o Justo. 2Ele é a vítima de expiação pelos nossos pecados, e não só pelos nossos, mas também pelos pecados do mundo inteiro."
+  },
+  "reflexao": {
+    "tituloBreve": "Obedecer sem explicação",
+    "corpo": "É ainda noite em Belém. José desperta sobressaltado: um anjo lhe ordena fugir. Ele \"levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito\" (v.14). Enquanto a pequena família foge pela escuridão, a cidade dorme sem saber que os soldados de Herodes já se aproximam. O Menino será salvo; as outras crianças, não.\n\nAqui está o corte: a obediência de José não é garantia de que o mal será detido — é garantia de que ele estará onde Deus o quer, aconteça o que acontecer aos outros. Ele não pergunta por que seu Filho escapa e os filhos de Belém não escapam. Obedece de noite, sem explicações, e caminha.\n\nSão Josemaría, ao falar da obediência em Caminho, insiste que obedecer sem demora, sem exigir primeiro entender todo o alcance do que se pede, é o caminho mais curto para identificar-se com a vontade de Deus. José não recebe resposta ao mistério do massacre; recebe apenas a certeza de estar fazendo agora o que o Pai pede.\n\nA falha que este Evangelho desnuda é sutil: tratamos a obediência e a oração como um seguro contra a dor — se eu confiar, se eu rezar bem, o mal será desviado de mim e dos meus. E quando o sofrimento alheio, ou o próprio, persiste apesar de tudo, a tentação é concluir que Deus falhou. Raquel chora e não quer ser consolada (v.18): sua dor é real, o Evangelho não a disfarça nem a explica.\n\nMas o mesmo Pai que permitiu Belém chorar é quem, depois, há de ressuscitar esse Menino depois da Cruz. A filiação divina não promete ausência de dor: promete que nenhuma dor, por mais escura, fica fora das mãos do Pai. Ser filho é confiar antes de entender — e recomeçar a confiar cada vez que a noite parecer vencer.",
+    "paraSilencio": "Há alguma dor, sua ou de alguém que você ama, que você só entregaria a Deus depois que Ele a explicasse?",
+    "proposito": "Hoje, diante de uma dor não resolvida, dizer devagar, sem pedir explicações: \"Pai, em tuas mãos\", e seguir a tarefa seguinte com essa confiança.",
+    "ancora": "Caminho, no espírito do capítulo sobre a Obediência: obedecer sem demora, sem discutir, é o caminho mais curto e seguro para unir a vontade própria à de Deus.",
+    "imageTheme": "Fuga para o Egito e o massacre dos Santos Inocentes em Belém"
+  },
+  "image": null,
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2026-12-28T11:10:45.816Z",
+    "caracteres": 1650
+  }
+}
