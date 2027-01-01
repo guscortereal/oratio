@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "liturgia": "Santa Maria, Mãe de Deus, Solenidade",
+  "cor": "Branco",
+  "evangelho": {
+    "referencia": "Lc 2, 16-21",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+    "texto": "Naquele tempo, 16os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura.17Tendo-o visto, contaram o que lhes fora dito sobre o menino. 18E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam.19Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração.20Os pastores voltaram, glorificando e louvando a Deus por tudo que tinham visto e ouvido, conforme lhes tinha sido dito. 21Quando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como fora chamado pelo anjo antes de ser concebido."
+  },
+  "primeiraLeitura": {
+    "referencia": "Nm 6, 22-27",
+    "texto": "O Senhor falou a Moisés, dizendo: 23“Fala a Aarão e a seus filhos: Ao abençoar os filhos de Israel, dizei-lhes: 24‘O Senhor te abençoe e te guarde! 25O Senhor faça brilhar sobre ti a sua face, e se compadeça de ti! 26O Senhor volte para ti o seu rosto e te dê a paz!’ 27Assim invocarão o meu nome sobre os filhos de Israel, e eu os abençoarei”."
+  },
+  "reflexao": {
+    "tituloBreve": "Guardar antes de contar",
+    "corpo": "A gruta ainda cheira a feno e a noite recente. Os pastores chegam sem fôlego, contam o que os anjos lhes haviam dito, e todos os que ouvem ficam maravilhados. Há vozes, espanto, narrativa que corre de boca em boca. No meio desse alvoroço, um único versículo muda de tom: \"Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração\" (Lc 2,19). Ela não compete com o barulho. Não precisa validar o mistério contando-o primeiro.\n\nAqui está o corte: há uma diferença entre viver os fatos de Deus e apenas narrá-los. Os pastores glorificam, e isso é bom — é o primeiro movimento da fé. Mas Maria faz algo mais fundo: deixa que o acontecido amadureça dentro, antes de qualquer palavra. São Josemaría insiste, no espírito de Caminho, em que sem silêncio interior a alma dispersa em palavras aquilo que só o recolhimento pode converter em vida; quem fala antes de guardar, esvazia o que recebeu.\n\nA falha que este versículo acusa é comum justamente neste início de ano: a tentação de multiplicar propósitos em voz alta, comentar planos, narrar a própria vida espiritual a quem quiser ouvir, como se o compartilhar substituísse o meditar. Vive-se hoje sob pressão de contar tudo no instante em que acontece — inclusive as graças. E o coração, sem tempo de guardar, não converte em filiação o que recebeu como dádiva.\n\nMas não há aqui motivo de desalento, só de recomeço. Deus não pede primeiro eloquência, pede um coração filial que escute antes de responder. Se já dispersaste em palavras o que deverias ter guardado, o Menino ainda está deitado na manjedoura, esperando que alguém, como a Mãe, apenas O contemple em silêncio antes de sair a anunciar.",
+    "paraSilencio": "O que estou guardando de fato no coração, antes de contá-lo a alguém?",
+    "proposito": "Hoje, antes de comentar com alguém os planos ou graças do ano novo, reservar cinco minutos de silêncio para guardá-los apenas diante de Deus.",
+    "ancora": "São Josemaría, em Caminho, ao tratar do silêncio interior: sem recolhimento a alma dispersa em palavras o que só a meditação converte em vida.",
+    "imageTheme": "A gruta de Belém: pastores maravilhados contam o que viram, Maria guarda tudo em silêncio no coração"
+  },
+  "image": null,
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2027-01-01T10:54:38.291Z",
+    "caracteres": 1666
+  }
+}
