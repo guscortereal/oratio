@@ -1,0 +1,38 @@
+{
+  "date": "2027-01-02",
+  "liturgia": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja, Memória",
+  "cor": "Branco",
+  "evangelho": {
+    "referencia": "Jo 1, 19-28",
+    "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+    "texto": "19Este foi o testemunho de João quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: “Quem és tu?” 20João confessou e não negou. Confessou: “Eu não sou o Messias”. 21Eles perguntaram: “Quem és, então? És tu Elias?” João respondeu: “Não sou”. Eles perguntaram: “És o profeta?” Ele respondeu: “Não”. 22Perguntaram então: “Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?” 23João declarou: “Eu sou a voz que grita no deserto: ‘Aplainai o caminho do Senhor’ – conforme disse o profeta Isaías”. 24Ora, os que tinham sido enviados pertenciam aos fariseus 25e perguntaram: “Por que então andas batizando se não és o Messias, nem Elias, nem o profeta?” 26João respondeu: “Eu batizo com água; mas no meio de vós está aquele que vós não conheceis 27e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias”. 28Isso aconteceu em Betânia além do Jordão, onde João estava batizando."
+  },
+  "primeiraLeitura": {
+    "referencia": "1Jo 2, 22-28",
+    "texto": "Caríssimos: 22quem é mentiroso, senão aquele que nega que Jesus é o Cristo? O Anticristo é aquele que nega o Pai e o Filho. 23Todo aquele que nega o Filho também não possui o Pai. Quem confessa o Filho possui também o Pai. 24Permaneça dentro de vós aquilo que ouvistes desde o princípio. Se o que ouvistes desde o princípio permanecer em vós, permanecereis com o Filho e com o Pai. 25E esta é a promessa que ele nos fez: a vida eterna. 26Escrevo isto a respeito dos que procuram desencaminhar-vos. 27Quanto a vós mesmos, a unção que recebestes da parte de Jesus permanece convosco, e não tendes necessidade de que alguém vos ensine. A sua unção vos ensina tudo, e ela é verdadeira e não mentirosa. Por isso, conforme a unção de Jesus vos ensinou, permanecei nele. 28Então, agora, filhinhos, permanecei nele. Assim poderemos ter plena confiança, quando ele se manifestar, e não seremos vergonhosamente afastados dele, quando da sua vinda."
+  },
+  "reflexao": {
+    "tituloBreve": "Voz, não a Palavra",
+    "corpo": "Betânia além do Jordão. Uma delegação chega do templo — sacerdotes e levitas, gente de peso — para interrogar um homem vestido de pele de camelo, que vive do deserto e para o deserto fala. A pergunta é direta: “Quem és tu?” E João, que poderia ter se deixado lisonjear pela importância da pergunta, responde com uma nitidez que corta: “Eu não sou o Messias” (Jo 1,20).\n\nRepare: não perguntaram se ele era alguém grande. Perguntaram quem ele era, e ele começou por dizer quem não era. Essa é a primeira virtude de João — saber, com precisão cirúrgica, aquilo que não lhe pertence. Não é o Messias, não é Elias, não é o profeta. É voz. Só voz. E uma voz só tem sentido quando carrega uma Palavra que não é sua.\n\nHá aqui uma tentação que conhecemos bem, ainda que vestida de roupas modernas: a necessidade de ser alguém diante dos outros, de ocupar um lugar maior do que o que nos foi dado — no trabalho, querendo o crédito que é de outro; na família, competindo por atenção; na vida de piedade, medindo-nos pela grandeza aparente da missão, e não pela fidelidade ao pequeno. São Josemaría, em Caminho, ao falar da humildade, insiste em que a alma que busca a Deus deve aprender a desaparecer, para que só Jesus apareça através dela. Não é autoanulação: é a liberdade de quem já não precisa fingir ser o centro.\n\nO versículo acusa essa sede disfarçada de protagonismo — e a cura não está em rebaixar-se por vaidade invertida, mas em descansar na filiação: sou filho, não preciso ser o Messias de nada. Minha grandeza é ser voz fiel, e isso já basta ao Pai.",
+    "paraSilencio": "Em que gesto de hoje quis, sem perceber, ser mais do que voz?",
+    "proposito": "Hoje, fazer um bem pequeno sem que ninguém fique sabendo que foi você quem fez.",
+    "ancora": "São Josemaría, em Caminho, ao tratar da humildade: a alma deve aprender a desaparecer, para que só Jesus apareça",
+    "imageTheme": "João Batista interrogado por sacerdotes e levitas às margens do Jordão"
+  },
+  "image": {
+    "query": "John the Baptist preaching in the wilderness Jordan",
+    "title": "'Saint John Preaching in the Wilderness' RMG PY6133.tiff",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%27Saint_John_Preaching_in_the_Wilderness%27_RMG_PY6133.tiff/lossy-page1-1920px-%27Saint_John_Preaching_in_the_Wilderness%27_RMG_PY6133.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fullSrc": "https://upload.wikimedia.org/wikipedia/commons/0/02/%27Saint_John_Preaching_in_the_Wilderness%27_RMG_PY6133.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:%27Saint_John_Preaching_in_the_Wilderness%27_RMG_PY6133.tiff",
+    "artist": "John Boydell; John Browne; Richard Earlom; after Salvator Rosa",
+    "credit": "http://collections.rmg.co.uk/collections/objects/146080",
+    "license": "Public domain",
+    "licenseUrl": ""
+  },
+  "meta": {
+    "model": "claude-sonnet-5",
+    "geradoEm": "2027-01-02T10:09:53.687Z",
+    "caracteres": 1553
+  }
+}
